@@ -1,5 +1,3 @@
-/* the stat row and the image + text rows are wider than a phone screen,
-   so let them wrap; the text beside a cover shrinks before it wraps */
 .stats,
 .feature {
 	flex-wrap: wrap;
@@ -49,7 +47,6 @@
 	transition: width 0.5s ease-in-out;
 }
 
-/* the newest month is the one this page is about */
 .history li:last-child .bar {
 	background: linear-gradient(120deg, #20880c 0, #6fcf6f 37.5%, #20880c 100%);
 	opacity: 1;
@@ -57,4 +54,36 @@
 
 .history .plays {
 	text-align: right;
+}
+
+#archive-list {
+	list-style: none;
+  	margin: 0;
+  	padding: 0;
+}
+
+#archive-list li {
+	margin: 0;
+ 	padding: 0;
+	font-family: Verdana, Geneva, sans-serif;
+  	color: black;
+  	border: 2px dotted #555;
+  	padding: 6px;
+  	margin-bottom: 4px;
+}
+
+#archive-list a {
+	color: #6fcf6f;
+  	text-decoration: underline;
+  	font-weight: bold;
+}
+
+#archive-list.collapsed {
+	display: none;
+}
+
+#archive-toggle {
+  	font-weight: bold;
+  	cursor: pointer;
+  	user-select: none;
 }
