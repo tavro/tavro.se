@@ -17,9 +17,13 @@ function calculateAge() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  document.getElementById("age").textContent = calculateAge();
+  const ageEl = document.getElementById("age");
+  if (ageEl) {
+    ageEl.textContent = calculateAge();
+  }
 
   const slider = document.getElementById("info-slider");
+  if (!slider) return;
 
   function updateContent() {
     const value = parseInt(slider.value, 10);

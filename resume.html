@@ -13,16 +13,15 @@
 	<body>
 		<header>
 			<div class="vertical-pair">
-				<h1>th@tavro.se:~/$ <span id="cmd"><span class="cursor"></span></span></h1>
+				<h1>th@tavro.se:~/resume/$</h1>
 				<nav>
 					<ul>
 						<li><a id="home" href="index.html">~</a></li>
 						<li><a id="resume" href="#" class="active">&lt;resume/&gt;</a></li>
 						<li><a id="blog" href="blog.html">/blog</a></li>
 						<li><a id="now" href="now/index.html">/now</a></li>
-                                                <li><a id="explore" href="explore/index.html">/explore</a></li>
-                                        </ul>
-                                </nav>
+					</ul>
+				</nav>
 			</div>
 		</header>
 
@@ -31,10 +30,6 @@
 				<div class="slider-container vertical-pair">
 					<small class="slider-label">how much do you want to know?</small>
 					<input type="range" id="info-slider" min="1" max="4" value="4" />
-				</div>
-				<div class="vertical-pair">
-					<h2>th@tavro.se</h2>
-					<p>i am a <span id="age"></span> year-old software developer, currently living in sweden.<span class="info-2"> i have a master's degree in computer science and i am currently employed for <mark><a href="https://www.opera.com/">Opera Software</a></mark>, the browser company.</span><span class="info-3"> fun fact, i wrote <mark><a href="https://github.com/tavro/blog-posts/blob/main/the-story-of-how-i-started-to-write-code.md">my first program</a></mark> in 2011, when i was only 11 years old! :-)</span></p>
 				</div>
 				<div class="vertical-pair">
 					<h2>work experiences</h2>
@@ -206,7 +201,10 @@
 		</main>
 
 		<footer>
-			<small>this website was written by a human, by hand, using HTML, CSS and JavaScript.</small>
+			<div class="footer-line">
+				<small>this website was written by a human, by hand, using HTML, CSS and JavaScript.</small>
+				<a id="explore" href="explore/index.html">/explore</a>
+			</div>
 		</footer>
 	</body>
 </html>

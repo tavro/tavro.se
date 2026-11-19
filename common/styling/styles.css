@@ -11,6 +11,7 @@ img {
 
 h1,
 h2 {
+	font-size: 1.5em;
 	width: fit-content;
 	background: linear-gradient(120deg, #20880c 0, #6fcf6f 37.5%, #20880c 100%);
 	background-clip: text;
@@ -87,25 +88,85 @@ mark a {
 	color: white;
 }
 
-.cursor {
-	display: inline-block;
-	width: 12px;
-	height: 20px;
-	background: white;
-	border-radius: 1px;
-	animation: cursor 1s infinite;
+.footer-line {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+	flex-wrap: wrap;
 }
 
-@keyframes cursor {
-	0% {
-		opacity: 0;
-	}
-	50% {
-		opacity: 1;
-	}
-	100% {
-		opacity: 0;
-	}
+.footer-line a,
+footer a#explore {
+	color: #555;
+	text-decoration: none;
+	font-size: small;
+}
+
+.footer-line a:hover,
+footer a#explore:hover {
+	color: #6fcf6f;
+}
+
+.slider-container {
+	max-width: 280px;
+}
+
+.slider-label {
+	color: #555;
+	font-size: 0.85rem;
+}
+
+input[type="range"] {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 100%;
+	height: 4px;
+	border-radius: 2px;
+	background: #333;
+	outline: none;
+	margin: 8px 0;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #6fcf6f;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+	background: #20880c;
+}
+
+input[type="range"]::-moz-range-thumb {
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #6fcf6f;
+	border: none;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+
+input[type="range"]::-moz-range-thumb:hover {
+	background: #20880c;
+}
+
+input[type="range"]::-moz-range-track {
+	background: #333;
+	height: 4px;
+	border-radius: 2px;
+}
+
+hr {
+	border: 0;
+	border-top: 1px solid #222;
+	margin: 0;
 }
 
 .gray {
